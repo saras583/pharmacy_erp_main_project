@@ -7,7 +7,9 @@ class DashboardData {
   final int expiringCount;
 
   DashboardData({
+
     required this.todaySales,
+    
     required this.totalTransactions,
     required this.totalProducts,
     required this.lowStockCount,
